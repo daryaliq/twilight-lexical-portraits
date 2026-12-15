@@ -85,7 +85,7 @@
 2. При необходимости установить библиотеки в кодовой ячейке:
 
    ```python
-   %pip install requests beautifulsoup4 pandas spacy nltk scikit-learn matplotlib seaborn
+   ! pip install requests beautifulsoup4 pandas spacy nltk scikit-learn matplotlib seaborn
    ```
 
 3. Выполнить все ячейки последовательно (меню «Среда выполнения» → «Выполнить все»).
